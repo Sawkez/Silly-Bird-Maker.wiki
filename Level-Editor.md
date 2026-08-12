@@ -13,7 +13,8 @@ You can hold ctrl and drag a room to move it.
 # Placing tiles
 Use the menu on the right to select a foreground tile sheet. You can left click to place tiles anywhere in the level.  
 Placed tiles will be attributed to the currently selected room, and the room will be resized to fit all of them.  
-Use right click to erase any tiles placed in the currently selected room.
+Use right click to erase any tiles placed in the currently selected room.  
+See [this guide](https://github.com/Sawkez/Silly-Bird-Maker/wiki/Importing-Custom-Tiles) to learn how to create custom tiles.
 
 # Placing spikes
 In the menu on the right, select the Special tab near the top. Then, press the Spikes to place spikes.  
