@@ -1,7 +1,7 @@
 <img width="1202" height="735" alt="image" src="https://github.com/user-attachments/assets/d6d174ff-f9d6-4506-8225-1fd62d458c88" />
 
 You can create custom skins for use in Silly Bird Sidequest using the Skin Editor.  
-Follow this guide to create all the necessary assets.  
+Follow [this guide](https://github.com/Sawkez/Silly-Bird-Maker/wiki/Creating-Skin-Assets) to create all the necessary assets.  
 
 You must use Edit -> Reload images in the menu bar at the top of the window every time you change any of the sprites to see the changes.  
 
