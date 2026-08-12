@@ -1,0 +1,3 @@
+Once you launch Silly Bird Maker, you will be greeted with a screen allowing you to select a project folder.
+Here, you may select an existing Silly Bird Maker project to edit, or select an empty folder to create a new project.
+Once you select a folder, you will be taken to the Project Menu.
